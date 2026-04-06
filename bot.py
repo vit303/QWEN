@@ -6,7 +6,7 @@ from peft import PeftModel
 import os
 import time
 
-VK_TOKEN = "vk1.a.SYmNDLGla8_NW5B_9NMoTEF7Mo6-O7PoVvwOFA9GYuXDY1ZPn1jAlRuhcfG2Rg4FrqgBwnSEGn5J5sGYQBrqO2g7YCKP4kPH63iyv121m_vxgfgysQtVabRUbigz-FG_Ja16Cej7xFGqHlZ01hiHwo8L2ohRHpYsiHwydoRxz2kFCDVrf51NQyXSbsu3Mf9y7y7I1OpHEyoBCUMP-bpipg"
+VK_TOKEN = "Ваш ТОКЕН"
 MODEL_PATH = "./ngtu-qwen-finetuned/lora_adapter"
 
 class SimpleLLMBot:
